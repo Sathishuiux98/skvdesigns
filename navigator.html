@@ -2353,6 +2353,16 @@ html body .pf #work .case:nth-of-type(even) .c-img>.wk-big{right:auto;left:-12%;
 @media (max-width:767px){html body .pf #work .c-img>.wk-big{width:90%}}
 @media (prefers-reduced-motion:reduce){html body .pf .svm-d use{stroke-dashoffset:0!important;animation:none!important}html body .pf .hero-w::before{animation:none!important}}
 
+/* case studies: the same field, tinted with the project's own colour */
+html body .pf.pf.pf.pf .aura.aura.aura>i:nth-child(1){background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 30%,transparent),color-mix(in srgb,var(--y) 21%,transparent) 25%,color-mix(in srgb,var(--y) 10%,transparent) 50%,color-mix(in srgb,var(--y) 3%,transparent) 75%,transparent)!important}
+html body .pf.pf.pf.pf .aura.aura.aura>i:nth-child(2){background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 18%,transparent),color-mix(in srgb,var(--y) 12%,transparent) 25%,color-mix(in srgb,var(--y) 6%,transparent) 50%,color-mix(in srgb,var(--y) 1.5%,transparent) 75%,transparent)!important}
+html body .pf.pf.pf.pf .aura.aura.aura>i:nth-child(3){background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 22%,transparent),color-mix(in srgb,var(--y) 14%,transparent) 25%,color-mix(in srgb,var(--y) 7%,transparent) 50%,color-mix(in srgb,var(--y) 2%,transparent) 75%,transparent)!important}
+html body .pf.pf.pf.pf .aura.aura.aura>b{background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 20%,transparent),color-mix(in srgb,var(--y) 6%,transparent) 50%,transparent)!important}
+html body .pf.pf.pf.pf.dark .aura.aura.aura>i:nth-child(1){background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 12%,transparent),color-mix(in srgb,var(--y) 8%,transparent) 25%,color-mix(in srgb,var(--y) 4%,transparent) 50%,color-mix(in srgb,var(--y) 1%,transparent) 75%,transparent)!important}
+html body .pf.pf.pf.pf.dark .aura.aura.aura>i:nth-child(2){background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 8%,transparent),color-mix(in srgb,var(--y) 5%,transparent) 25%,color-mix(in srgb,var(--y) 2.5%,transparent) 50%,color-mix(in srgb,var(--y) 0.6%,transparent) 75%,transparent)!important}
+html body .pf.pf.pf.pf.dark .aura.aura.aura>i:nth-child(3){background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 7%,transparent),color-mix(in srgb,var(--y) 4.5%,transparent) 25%,color-mix(in srgb,var(--y) 2.2%,transparent) 50%,color-mix(in srgb,var(--y) 0.6%,transparent) 75%,transparent)!important}
+html body .pf.pf.pf.pf.dark .aura.aura.aura>b{background-image:radial-gradient(closest-side,color-mix(in srgb,var(--y) 14%,transparent),color-mix(in srgb,var(--y) 4%,transparent) 50%,transparent)!important}
+
 /* ===== ambient layer: a warm gradient field behind every surface + a soft glow that follows the cursor ===== */
 body:has(.pf){background:#FFFFFF}
 body:has(.pf.dark){background:#0C0C0B}
@@ -2378,7 +2388,7 @@ html body .pf #work .case .c-img>.wk-glow::after{content:"";position:absolute;le
 html body .pf .sec-h{border-bottom:0!important;padding-bottom:0!important}
 html body .pf .sec-h+*,html body .pf .sec-h+*>:first-child{border-top:0!important}
 /* keep the dark-mode surface pass away from the ambient layer */
-html body .pf.pf .aura.aura,html body .pf.pf .aura.aura>i,html body .pf.pf .aura.aura>b{background-color:transparent!important;box-shadow:none!important}
+html body .pf.pf .aura.aura,html body .pf.pf.pf .aura.aura.aura>i,html body .pf.pf.pf .aura.aura.aura>b{background-color:transparent!important;box-shadow:none!important}
 html body .pf .aura i:nth-child(1){background-image:radial-gradient(closest-side,rgba(255,209,5,.34),transparent)!important}
 html body .pf .aura i:nth-child(2){background-image:radial-gradient(closest-side,rgba(255,170,60,.22),transparent)!important}
 html body .pf .aura i:nth-child(3){background-image:radial-gradient(closest-side,rgba(255,226,120,.26),transparent)!important}
@@ -2387,12 +2397,12 @@ html body .pf.dark .aura b{background-image:radial-gradient(closest-side,rgba(25
 
 /* smoother, larger field: no blur filter, eased multi-stop falloff, sized to the larger side */
 html body .pf .aura i{filter:none!important;opacity:1!important}
-html body .pf.pf .aura.aura>i:nth-child(1){width:110vmax;height:110vmax;left:-45vmax;top:-55vmax;background-image:radial-gradient(closest-side,rgba(255,209,5,.20),rgba(255,209,5,.14) 25%,rgba(255,209,5,.07) 50%,rgba(255,209,5,.02) 75%,transparent)!important}
-html body .pf.pf .aura.aura>i:nth-child(2){width:95vmax;height:95vmax;right:-50vmax;left:auto;top:10vh;background-image:radial-gradient(closest-side,rgba(255,170,60,.12),rgba(255,170,60,.08) 25%,rgba(255,170,60,.04) 50%,rgba(255,170,60,.01) 75%,transparent)!important}
-html body .pf.pf .aura.aura>i:nth-child(3){width:90vmax;height:90vmax;left:10vw;bottom:-60vmax;background-image:radial-gradient(closest-side,rgba(255,226,120,.14),rgba(255,226,120,.09) 25%,rgba(255,226,120,.045) 50%,rgba(255,226,120,.012) 75%,transparent)!important}
-html body .pf.pf.dark .aura.aura>i:nth-child(1){background-image:radial-gradient(closest-side,rgba(255,196,0,.10),rgba(255,196,0,.07) 25%,rgba(255,196,0,.035) 50%,rgba(255,196,0,.01) 75%,transparent)!important}
-html body .pf.pf.dark .aura.aura>i:nth-child(2){background-image:radial-gradient(closest-side,rgba(255,150,40,.07),rgba(255,150,40,.045) 25%,rgba(255,150,40,.02) 50%,rgba(255,150,40,.006) 75%,transparent)!important}
-html body .pf.pf.dark .aura.aura>i:nth-child(3){background-image:radial-gradient(closest-side,rgba(255,214,90,.06),rgba(255,214,90,.04) 25%,rgba(255,214,90,.02) 50%,rgba(255,214,90,.005) 75%,transparent)!important}
+html body .pf.pf.pf .aura.aura.aura>i:nth-child(1){width:110vmax;height:110vmax;left:-45vmax;top:-55vmax;background-image:radial-gradient(closest-side,rgba(255,209,5,.20),rgba(255,209,5,.14) 25%,rgba(255,209,5,.07) 50%,rgba(255,209,5,.02) 75%,transparent)!important}
+html body .pf.pf.pf .aura.aura.aura>i:nth-child(2){width:95vmax;height:95vmax;right:-50vmax;left:auto;top:10vh;background-image:radial-gradient(closest-side,rgba(255,170,60,.12),rgba(255,170,60,.08) 25%,rgba(255,170,60,.04) 50%,rgba(255,170,60,.01) 75%,transparent)!important}
+html body .pf.pf.pf .aura.aura.aura>i:nth-child(3){width:90vmax;height:90vmax;left:10vw;bottom:-60vmax;background-image:radial-gradient(closest-side,rgba(255,226,120,.14),rgba(255,226,120,.09) 25%,rgba(255,226,120,.045) 50%,rgba(255,226,120,.012) 75%,transparent)!important}
+html body .pf.pf.pf.dark .aura.aura.aura>i:nth-child(1){background-image:radial-gradient(closest-side,rgba(255,196,0,.10),rgba(255,196,0,.07) 25%,rgba(255,196,0,.035) 50%,rgba(255,196,0,.01) 75%,transparent)!important}
+html body .pf.pf.pf.dark .aura.aura.aura>i:nth-child(2){background-image:radial-gradient(closest-side,rgba(255,150,40,.07),rgba(255,150,40,.045) 25%,rgba(255,150,40,.02) 50%,rgba(255,150,40,.006) 75%,transparent)!important}
+html body .pf.pf.pf.dark .aura.aura.aura>i:nth-child(3){background-image:radial-gradient(closest-side,rgba(255,214,90,.06),rgba(255,214,90,.04) 25%,rgba(255,214,90,.02) 50%,rgba(255,214,90,.005) 75%,transparent)!important}
 @keyframes auA{to{transform:translate(6vmax,5vmax)}}
 @keyframes auB{to{transform:translate(-5vmax,-6vmax)}}
 @keyframes auC{to{transform:translate(-6vmax,-4vmax)}}
@@ -2558,6 +2568,9 @@ function pfAura(r){
   addEventListener('pointermove',function(e){ tx=e.clientX; ty=e.clientY; a.classList.add('on'); if(!raf) raf=requestAnimationFrame(loop); },{passive:true});
   document.addEventListener('pointerleave',function(){ a.classList.remove('on'); });
 }
+
+
+
 
 
 
