@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"><defs><filter id="p" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><g filter="url(#p)" fill="none" stroke="#1D1D1B" stroke-linecap="round" stroke-linejoin="round">
+<rect x="70" y="60" width="230" height="280" rx="18" stroke-width="2.6" fill="#fff"/>
+<path d="M92 92h120" stroke-width="2.4"/><path d="M92 112h70" stroke-width="1.6" opacity=".5"/>
+<rect x="92" y="136" width="186" height="74" rx="10" stroke-width="2.2" stroke="#5C5C57"/>
+<path d="M106 194l30-26 22 14 34-30 28 18" stroke="#5C5C57" stroke-width="2.2"/>
+<rect x="92" y="226" width="88" height="56" rx="10" stroke-width="2.2"/><rect x="190" y="226" width="88" height="56" rx="10" stroke-width="2.2"/>
+<path d="M104 246h50M104 262h34M202 246h50M202 262h30" stroke-width="1.6" opacity=".6"/>
+<rect x="92" y="296" width="96" height="28" rx="14" stroke-width="2.2" fill="#1D1D1B"/>
+<rect x="400" y="70" width="120" height="66" rx="10" stroke-width="2.2" fill="#fff" transform="rotate(-6 460 103)"/>
+<path d="M412 110l24-18 18 10 26-20" stroke="#8C8C86" stroke-width="2.2" transform="rotate(-6 460 103)"/>
+<rect x="430" y="170" width="140" height="56" rx="10" stroke-width="2.2" fill="#fff" transform="rotate(5 500 198)"/>
+<path d="M446 192h80M446 208h52" stroke-width="1.6" opacity=".6" transform="rotate(5 500 198)"/>
+<rect x="396" y="262" width="104" height="30" rx="15" stroke-width="2.2" fill="#2C2C2A" transform="rotate(-4 448 277)"/>
+<path d="M386 104C350 110 330 140 318 170" stroke-width="2" stroke-dasharray="6 7"/><path d="M312 158l5 13 12-6" stroke-width="2"/>
+<path d="M420 200C380 210 350 214 314 214" stroke-width="2" stroke-dasharray="6 7"/><path d="M324 206l-10 8 10 8" stroke-width="2"/>
+<path d="M392 280C360 286 340 296 312 302" stroke-width="2" stroke-dasharray="6 7"/><path d="M322 292l-10 10 12 4" stroke-width="2"/>
+<path d="M560 290l6 14 15 2-11 10 3 15-13-7-14 7 3-15-11-10 15-2z" stroke-width="2" fill="#D9D9D4"/>
+<path d="M548 60l8-8M560 74h10M540 52v-10" stroke="#8C8C86" stroke-width="2"/>
+<path d="M60 360c30-6 50 6 80 0" stroke-width="1.4" opacity=".45"/>
+</g></svg>

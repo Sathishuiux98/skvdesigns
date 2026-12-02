@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400"><defs><filter id="p" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><g filter="url(#p)" fill="none" stroke="#1D1D1B" stroke-linecap="round" stroke-linejoin="round">
+<path d="M120 90c60-14 120-10 200 10v250c-80-20-140-24-200-10z" stroke-width="2.6" fill="#fff"/>
+<path d="M320 100c70-20 130-24 200-10v250c-70-14-130-10-200 10z" stroke-width="2.6" fill="#fff"/>
+<path d="M320 100v250" stroke-width="2"/>
+<path d="M150 140h130M150 168h110M150 196h140" stroke-width="1.6" opacity=".45"/>
+<path d="M150 240c20-14 40-14 60 0s40 14 60 0" stroke="#5C5C57" stroke-width="2.2"/>
+<ellipse cx="200" cy="290" rx="34" ry="18" stroke-width="2.2"/><circle cx="200" cy="290" r="8" fill="#1D1D1B" stroke-width="1"/>
+<path d="M162 290c10-24 66-24 76 0" stroke-width="1.6" opacity=".5"/>
+<rect x="360" y="132" width="110" height="96" rx="4" stroke-width="2.2" fill="#ECECE8" transform="rotate(-5 415 180)"/>
+<path d="M378 160h70M378 180h56M378 200h64" stroke-width="1.6" opacity=".6" transform="rotate(-5 415 180)"/>
+<rect x="392" y="238" width="104" height="86" rx="4" stroke-width="2.2" fill="#D9D9D4" transform="rotate(4 444 281)"/>
+<path d="M410 266l12 12 26-30" stroke="#2C2C2A" stroke-width="3" transform="rotate(4 444 281)"/>
+<path d="M540 300l-150-200" stroke-width="2.6"/><path d="M548 312l-8-12 6-4 8 12z" stroke-width="2" fill="#D9D9D4"/>
+<path d="M384 92l-6-14 12 8z" stroke-width="2" fill="#1D1D1B"/>
+<path d="M552 120c14-14 34-14 48 0" stroke-width="2"/><path d="M560 112c4-12 0-22-6-28M576 106c2-12 6-20 12-26" stroke-width="1.6" opacity=".6"/>
+<rect x="540" y="120" width="70" height="66" rx="10" stroke-width="2.4" fill="#fff"/><path d="M610 136c18 0 18 30 0 30" stroke-width="2.2"/>
+<path d="M80 60l8 8M88 60l-8 8" stroke="#8C8C86" stroke-width="2"/><circle cx="600" cy="300" r="6" stroke="#5C5C57" stroke-width="2"/>
+</g></svg>
