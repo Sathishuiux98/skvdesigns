@@ -2979,19 +2979,28 @@ function pfDark(r){
     for(var k=0;k<7;k++){ var p=document.createElement('i'); p.className='dkp'; p.style.left=(b.left+b.width/2-3)+'px'; p.style.top=(b.top+b.height/2-3)+'px'; p.style.background=cols[k%cols.length]; r.appendChild(p);
       var a=(Math.PI*2*k/7)+Math.random()*.5, dist=26+Math.random()*16;
       p.animate([{transform:'translate(0,0) scale(1)',opacity:1},{transform:'translate('+Math.cos(a)*dist+'px,'+Math.sin(a)*dist+'px) scale(.2)',opacity:0}],{duration:620+Math.random()*200,easing:'cubic-bezier(.2,.8,.2,1)'}).onfinish=(function(q){return function(){ q.remove(); };})(p); } }
-  var saved=null; try{ saved=localStorage.getItem('pf-theme'); }catch(e){}
-  /* default: follow the system; light only when the system says light, otherwise dark. A choice made with the toggle wins. */
+  /* theme always follows the device. The toggle is a temporary override for this tab only (sessionStorage),
+     and any device switch drops it and applies the device theme straight away. Nothing is kept in localStorage. */
+  try{ localStorage.removeItem('pf-theme'); }catch(e){}
   function sysDark(){ try{ if(window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) return false; }catch(e){} return true; }
-  apply(saved==='dark'||(saved!=='light'&&sysDark()));
-  try{ var smq=matchMedia('(prefers-color-scheme: dark)'), onSys=function(){ var sv=null; try{ sv=localStorage.getItem('pf-theme'); }catch(e){} if(sv!=='dark'&&sv!=='light') apply(sysDark()); }; if(smq.addEventListener) smq.addEventListener('change',onSys); else if(smq.addListener) smq.addListener(onSys); }catch(e){}
+  var lastSys=sysDark();
+  function pick(){ var s=sysDark(), v=null; try{ v=sessionStorage.getItem('pf-theme'); }catch(e){}
+    if(v){ var sp=String(v).split('|'); if(sp[1]===(s?'dark':'light')&&(sp[0]==='dark'||sp[0]==='light')) return sp[0]==='dark'; try{ sessionStorage.removeItem('pf-theme'); }catch(e){} }
+    return s; }
+  apply(pick());
+  function onSys(){ var s=sysDark(); if(s===lastSys) return; lastSys=s; try{ sessionStorage.removeItem('pf-theme'); }catch(e){} apply(s); }
+  try{ var smq=matchMedia('(prefers-color-scheme: dark)'); if(smq.addEventListener) smq.addEventListener('change',onSys); else if(smq.addListener) smq.addListener(onSys); }catch(e){}
+  /* some browsers (iOS Safari, background tabs, back/forward cache) miss the change event: re-check whenever the page comes back */
+  document.addEventListener('visibilitychange',function(){ if(!document.hidden) onSys(); });
+  addEventListener('focus',onSys); addEventListener('pageshow',function(){ onSys(); if(r.classList.contains('dark')!==pick()) apply(pick()); });
   t.addEventListener('click',function(){
-    var d=!r.classList.contains('dark'); try{ localStorage.setItem('pf-theme',d?'dark':'light'); }catch(e){}
+    var d=!r.classList.contains('dark'); try{ var sn=sysDark(); if(d===sn) sessionStorage.removeItem('pf-theme'); else sessionStorage.setItem('pf-theme',(d?'dark':'light')+'|'+(sn?'dark':'light')); }catch(e){}
     var b=t.getBoundingClientRect(), x=b.left+b.width/2, y=b.top+b.height/2;
     if(!RM&&document.startViewTransition){ if(d) mark(); var vt=document.startViewTransition(function(){ apply(d); });
       var H=document.documentElement; H.classList.toggle('vt-rev',!d); vt.ready.then(function(){ var R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)), s0='circle(0px at '+x+'px '+y+'px)', s1='circle('+R+'px at '+x+'px '+y+'px)'; H.animate({clipPath:d?[s0,s1]:[s1,s0]},{duration:650,easing:d?'cubic-bezier(.4,0,.2,1)':'cubic-bezier(.6,0,.6,1)',fill:'forwards',pseudoElement:d?'::view-transition-new(root)':'::view-transition-old(root)'}); }).catch(function(){}); vt.finished.then(function(){ H.classList.remove('vt-rev'); },function(){ H.classList.remove('vt-rev'); });
     } else apply(d);
   });
-  addEventListener('storage',function(e){ if(e.key==='pf-theme') apply(e.newValue==='dark'); });
+  
   var ct=null; function rerun(){ clearTimeout(ct); ct=setTimeout(function(){ try{ fixc(r.classList.contains('dark')?'dark':'light'); }catch(e){} },900); }
   r.addEventListener('click',rerun); setTimeout(rerun,2500);
 }

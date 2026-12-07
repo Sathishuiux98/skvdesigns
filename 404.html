@@ -39,6 +39,6 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 <p>The link may be old or mistyped. The work is still a click away.</p>
 <div class="row"><a class="pri" href="/">Go to home</a><a class="sec" href="/#work">See selected work</a><a class="sec" href="/interactions">Interactions</a></div>
 </main>
-<script>(function(){var t=null;try{t=localStorage.getItem('pf-theme')}catch(e){}if(t!=='dark'&&t!=='light'){t='dark';try{if(matchMedia('(prefers-color-scheme: light)').matches)t='light'}catch(e){}}document.documentElement.setAttribute('data-theme',t)})();</script>
+<script>(function(){var H=document.documentElement;try{localStorage.removeItem('pf-theme')}catch(e){}function sys(){try{return matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}catch(e){return 'dark'}}function set(){var s=sys(),t=s,v=null;try{v=sessionStorage.getItem('pf-theme')}catch(e){}if(v){v=String(v).split('|');if(v[1]===s&&(v[0]==='dark'||v[0]==='light'))t=v[0];else try{sessionStorage.removeItem('pf-theme')}catch(e){}}H.setAttribute('data-theme',t)}set();try{var m=matchMedia('(prefers-color-scheme: dark)');m.addEventListener?m.addEventListener('change',set):m.addListener(set)}catch(e){}document.addEventListener('visibilitychange',set);addEventListener('pageshow',set)})();</script>
 </body>
 </html>
