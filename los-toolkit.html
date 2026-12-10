@@ -1,11 +1,8 @@
 <!doctype html><html lang="en"><head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-T3JV87VW');</script>
-<!-- End Google Tag Manager -->
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-CRQX8Q0FB2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-CRQX8Q0FB2');</script>
+<!-- End Google Analytics -->
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LOS Toolkit: Agentic Workspace Case Study · Sathishkumar V</title><meta name="description" content="How I redesigned a loan origination toolkit around an AI layer that prepares every step while the loan officer stays in charge. Research, AI workflow, design system."><meta name="author" content="Sathishkumar V"><meta property="og:type" content="article"><meta property="og:site_name" content="Sathishkumar V"><meta property="og:title" content="LOS Toolkit: Agentic Workspace Case Study · Sathishkumar V"><meta property="og:description" content="How I redesigned a loan origination toolkit around an AI layer that prepares every step while the loan officer stays in charge. Research, AI workflow, design system."><meta property="og:image" content="https://skvdesigns.com/og-los-toolkit.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#FFFFFF"><link rel="icon" href="favicon.svg?v=3" type="image/svg+xml"><link rel="icon" href="favicon-32.png?v=3" sizes="32x32" type="image/png"><link rel="shortcut icon" href="favicon.ico?v=3"><link rel="apple-touch-icon" href="apple-touch-icon.png?v=3"><link rel="canonical" href="https://skvdesigns.com/los-toolkit"><meta property="og:url" content="https://skvdesigns.com/los-toolkit"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "LOS Toolkit", "headline": "LOS Toolkit: Agentic Workspace Case Study", "description": "How I redesigned a loan origination toolkit around an AI layer that prepares every step while the loan officer stays in charge. Research, AI workflow, design system.", "image": "https://skvdesigns.com/og-los-toolkit.jpg", "author": {"@type": "Person", "name": "Sathishkumar V"}, "url": "https://skvdesigns.com/los-toolkit"}</script><link rel="preload" href="fonts/Geist-Variable.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="base.css"><style>
 
 /* ===== tablet + phone pass: header, section bar, loader, image-first, tap targets ===== */
@@ -2168,9 +2165,6 @@ html{scroll-behavior:smooth}
 }
 
 </style></head><body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T3JV87VW" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
 
 <div class="pf">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></svg>
@@ -2365,11 +2359,10 @@ html .pf .nvm .nvf a.nvb{order:-1;flex:1 0 100%;background:#0F0D0D!important;col
 <script id="bk-js">
 (function(){
   if(window.__bkCta) return; window.__bkCta=true;
-  /* every click on the booking link becomes a GTM event: book_call_click, with where it was clicked */
+  /* every click on the booking link becomes a GA4 event: book_call_click, with where it was clicked */
   document.addEventListener('click',function(e){
     var a=e.target&&e.target.closest&&e.target.closest('a[href^="https://cal.com/sathish-uiux-bookyourslot"]'); if(!a) return;
-    window.dataLayer=window.dataLayer||[];
-    window.dataLayer.push({event:'book_call_click',cta_location:a.getAttribute('data-cta')||'other',cta_text:(a.textContent||'').trim(),page_path:location.pathname,link_url:a.href});
+    if(typeof window.gtag==='function') window.gtag('event','book_call_click',{cta_location:a.getAttribute('data-cta')||'other',cta_text:(a.textContent||'').trim(),page_path:location.pathname,link_url:a.href,transport_type:'beacon'});
   },true);
 })();
 </script>
