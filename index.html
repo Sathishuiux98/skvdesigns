@@ -1929,6 +1929,21 @@ html{scroll-behavior:smooth}
 .pf .cp3.t4{--g:#2F7A27;--gd:#16300F;--glow:#DDF5D6;--rp:rgba(47,122,39,.35);--tk:#97E689;--avb:#E4F8E0;--ar:1440/828;--pa:390/845;--phb:#fff}
 .pf .cp3.t5{--g:#2B5CB0;--gd:#0B1730;--glow:#FFE2CA;--rp:rgba(43,92,176,.35);--tk:#FFC79A;--avb:#E7EEFA}
 
+</style><style>
+.pf .c-img.glm-wrap{display:block!important;grid-template-columns:none!important;grid-template-rows:none!important;height:auto!important;padding:0!important}
+.glm{position:relative;aspect-ratio:1128/700;overflow:hidden;border-radius:20px;background:radial-gradient(60% 70% at 12% 8%,#DCE6FF 0%,rgba(220,230,255,0) 70%),radial-gradient(55% 60% at 92% 12%,#EDE3FF 0%,rgba(237,227,255,0) 70%),linear-gradient(160deg,#E8EEFF 0%,#EFEBFF 55%,#F7F3FF 100%);isolation:isolate}
+.glm-cam{position:absolute;inset:0;perspective:2000px;perspective-origin:40% 30%}
+.glm-deck{position:absolute;inset:0;transform-style:preserve-3d}
+.glm .gd{position:absolute;left:7%;top:15%;width:72%;margin:0;transform-style:preserve-3d;opacity:0;will-change:transform,opacity;backface-visibility:hidden}
+.glm .gd img{display:block;width:100%;border-radius:12px;box-shadow:0 1px 2px rgba(23,28,43,.06),0 40px 80px -10px rgba(23,28,43,.22);will-change:transform}
+.glm-foot{position:absolute;left:24px;right:24px;bottom:20px;display:flex;align-items:flex-end;justify-content:space-between;gap:16px;z-index:20;pointer-events:none}
+.glm-caps{position:relative;height:58px;flex:1}
+.glm-cap{position:absolute;left:0;bottom:0;display:flex;flex-direction:column;gap:2px;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.9);backdrop-filter:blur(12px);box-shadow:0 8px 24px rgba(23,28,43,.10);opacity:0;white-space:nowrap}
+.glm-cap b{font:600 14px/20px Inter,system-ui,sans-serif;color:#121A2E}.glm-cap em{font:400 13px/18px Inter,system-ui,sans-serif;font-style:normal;color:#5A6480}
+.glm-bars{display:flex;gap:6px;padding:10px 12px;border-radius:999px;background:rgba(255,255,255,.8);backdrop-filter:blur(12px)}
+.glm-bars i{display:block;width:28px;height:4px;border-radius:4px;background:rgba(23,28,43,.14);overflow:hidden}
+.glm-bars b{display:block;height:100%;width:100%;transform:scaleX(0);transform-origin:left;background:#0F49F5;border-radius:4px}
+@media (max-width:640px){.glm-foot{left:12px;right:12px;bottom:12px}.glm-cap em{display:none}.glm-bars i{width:14px}}
 </style></head><body>
 
 <div class="pf">
@@ -1952,43 +1967,11 @@ html{scroll-behavior:smooth}
 <a class="pill" href="/los-toolkit">View case study <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
 <div class="c-foot"><span class="chip"><b>40+</b>screens</span><span class="chip"><b>6</b>core workflows</span><span class="chip"><b>15+</b>LO interviews</span></div>
 </div>
-<div class="c-img has-proto"><div class="proto" data-proto="" aria-label="Animated prototype: asking Autopilot to prepare a credit pull in the Atlas LO workspace">
-<div class="pw"><div class="a-app">
- <header class="a-hdr"><img class="a-logo" src="img/home/atlas-logo.svg" alt="atlas">
-  <span class="a-search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg><span>Search loans, borrowers</span><kbd>⌘K</kbd></span>
-  <span class="a-hr"><span class="a-live"><i class="a-lg"></i>Autopilot · 3 running</span><span class="a-ib"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 8 3 8H3s3-1 3-8"></path><path d="M10.3 20a2 2 0 0 0 3.4 0"></path></svg><i class="a-dot"></i></span><span class="a-ib"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"></path><path d="M12 17h.01"></path></svg></span><span class="a-me">MC<i></i></span></span>
- </header>
- <div class="a-body">
-  <nav class="a-rail"><span class="a-ri"><span class="a-rii"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l1.6 4.4L18 10l-4.4 1.6L12 16l-1.6-4.4L6 10l4.4-1.6z"></path><path d="M19 3v3M17.5 4.5h3"></path></svg></span>For you</span><span class="a-ri on"><span class="a-rii"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="6" rx="2" fill="currentColor"></rect><rect x="4" y="13" width="16" height="6" rx="2" fill="currentColor"></rect></svg></span>Pipeline</span><span class="a-ri"><span class="a-rii"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"></rect><path d="M8.5 12l2.5 2.5 4.5-5"></path></svg><i class="a-bdg">4</i></span>Tasks</span><span class="a-ri"><span class="a-rii"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg><i class="a-bdg">2</i></span>Inbox</span><span class="a-ri"><span class="a-rii"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v9h9"></path><path d="M20.5 15A9 9 0 1 1 9 3.5"></path></svg></span>Reports</span><span class="a-sp"></span><span class="a-ri"><span class="a-rii"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 2v3M12 19v3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1L7 17M17 7l2.1-2.1"></path></svg></span>Settings</span></nav>
-  <div class="a-main">
-   <div class="a-lh"><span class="a-back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"></path><path d="M11 18l-6-6 6-6"></path></svg></span><b class="a-nm">Raj &amp; Priya Patel</b><span class="a-badge warn b0">Credit needed</span><span class="a-badge ok b1">Credit pulled</span><span class="a-meta">#2026-PAT-0675 · Purchase · Fremont, CA</span><span class="a-gb a-exp"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4"></path><path d="M7 9l5-5 5 5"></path><path d="M5 20h14"></path></svg>Export to LOS</span></div>
-   <div class="a-strip">
-    <div class="a-g cr"><span class="a-gl">Credit · Raj Patel</span><span class="a-gv"><b class="v0">Not pulled</b><b class="v1">751</b></span><span class="a-tn"><em class="v0">Pull credit</em><em class="v1">Manage credit</em></span></div>
-    <div class="a-g"><span class="a-gl">Mortgage type</span><span class="a-gv"><b>Conventional</b></span><span class="a-tn">Select product</span></div>
-    <div class="a-g"><span class="a-gl">DU</span><span class="a-gv"><b>Staged · not run</b></span><span class="a-tn">Run DU</span></div>
-   </div>
-   <div class="a-tabs"><span class="on">Overview</span><span>Application</span><span>Pricing</span><span>Follow-ups</span><span>Docs</span></div>
-   <div class="a-stage">
-    <section class="a-card a-bor"><div class="a-ch"><b>Borrowers</b><span class="a-mute">2 on this loan</span></div>
-     <div class="a-row"><span class="a-av">RP</span><span class="a-grow"><b>Raj Patel</b><span class="a-mute">Primary · W-2 · Bay Area Health</span></span><span class="a-badge ok">Verified</span></div>
-     <div class="a-row"><span class="a-av">PP</span><span class="a-grow"><b>Priya Patel</b><span class="a-mute">Co-borrower · W-2</span></span><span class="a-badge ok">Verified</span></div>
-    </section>
-    <section class="a-card a-crc"><div class="a-ch"><span class="a-av">RP</span><b class="a-nm2">Raj Patel</b><span class="a-mute a-spx">Mid score</span></div>
-     <div class="a-score">751</div>
-     <div class="a-kv"><span>Experian</span><b>751</b></div><div class="a-kv"><span>TransUnion</span><b>746</b></div><div class="a-kv"><span>Equifax</span><b>758</b></div>
-    </section>
-   </div>
-  </div>
-  <aside class="a-panel">
-   <div class="a-ph"><i class="a-lg a-lg28"></i><b>Autopilot</b><span class="a-x"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"></path></svg></span></div>
-   <div class="a-thread">
-    <span class="a-today">TODAY</span>
-    <div class="a-um"><div class="a-ub">Run a soft credit pull for Raj Patel</div><span class="a-by r">You · 9:41 AM</span></div>
-    <div class="a-am"><span class="a-by"><i class="a-lg a-lg12"></i>Autopilot · 9:41 AM</span>
-     <article class="a-rc"><div class="a-rcb"><span class="a-badge grey">Ready for you</span><b class="a-rct">Soft credit pull · Raj Patel</b><span class="a-wk">Worked for 3s · 3 sources <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg></span>
-      <ul><li class="c1"><span class="a-ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"></path></svg></span>Credit authorization signed</li><li class="c2"><span class="a-ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"></path></svg></span>SSN matches ID documents</li><li class="c3"><span class="a-ok"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"></path></svg></span>Soft pull won’t affect scores</li></ul></div>
-      <div class="a-rcf"><span class="a-gb">Review</span><span class="a-pri"><i class="spin"></i><em class="e0">Pull credit</em><em class="e1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 12.5l4 4 8-9"></path></svg>Pulled</em></span></div>
-     </article>
+<div class="c-img glm-wrap"><div class="glm" data-glm aria-label="A short glimpse of six LOS Toolkit screens">
+<div class="glm-cam"><div class="glm-deck"><figure class="gd"><img src="img/case-studies/los-toolkit/01-for-you.webp" alt="For you"></figure><figure class="gd"><img src="img/case-studies/los-toolkit/08-pipeline.webp" alt="Pipeline"></figure><figure class="gd"><img src="img/case-studies/los-toolkit/02-loan-home.webp" alt="Loan overview"></figure><figure class="gd"><img src="img/case-studies/los-toolkit/30-autopilot-working.webp" alt="Autopilot working"></figure><figure class="gd"><img src="img/case-studies/los-toolkit/04-scenarios.webp" alt="Compare scenarios"></figure><figure class="gd"><img src="img/case-studies/los-toolkit/10-docs.webp" alt="Documents"></figure></div></div>
+<div class="glm-foot"><div class="glm-caps"><span class="glm-cap" data-i="0"><b>For you</b><em>Overnight briefing, and the two calls that are yours</em></span><span class="glm-cap" data-i="1"><b>Pipeline</b><em>Every loan, sorted by what needs you next</em></span><span class="glm-cap" data-i="2"><b>Loan overview</b><em>Key facts up top. Autopilot does the prep</em></span><span class="glm-cap" data-i="3"><b>Autopilot working</b><em>Live progress you can stop at any step</em></span><span class="glm-cap" data-i="4"><b>Compare scenarios</b><em>Two options, built from the application</em></span><span class="glm-cap" data-i="5"><b>Documents</b><em>Read and labelled. Unclear ones flagged</em></span></div><div class="glm-bars"><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i><i><b></b></i></div></div>
+</div></div>
+</article>
     </div>
    </div>
    <div class="a-cw"><div class="a-comp"><span class="a-in"><span class="typed"></span><span class="caret"></span><span class="a-plh">Ask Autopilot</span></span><span class="a-ca"><span class="a-cb"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5l-8.6 8.6a5 5 0 0 1-7.1-7.1l8.6-8.6a3.3 3.3 0 0 1 4.7 4.7l-8.6 8.6a1.7 1.7 0 0 1-2.4-2.4l7.9-7.9"></path></svg></span><span class="a-cb a-send"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg></span></span></div><p class="a-disc">Autopilot can make mistakes. Verify figures before acting.</p></div>
@@ -2128,6 +2111,43 @@ html .pf .bp-body .bk-band,html .pf article .bk-band{margin:56px 0 8px}
 html .pf .nvm .nvf{flex-wrap:wrap}
 html .pf .nvm .nvf a.nvb{order:-1;flex:1 0 100%;background:#0F0D0D!important;color:#fff!important;-webkit-text-fill-color:#fff;font:600 15px/1 Geist,Inter,sans-serif!important;min-height:48px;border-radius:999px;display:flex;align-items:center;justify-content:center;gap:8px}html .pf.dark .nvm .nvf a.nvb{background:#fff!important;color:#0F0D0D!important;-webkit-text-fill-color:#0F0D0D}
 @media (max-width:640px){html .pf .nav .r{gap:6px!important}html .pf .nav .r a.bk-nav{gap:0;padding:0;width:40px;justify-content:center}html .pf .nav .r a.bk-nav span{display:none}html .pf .nav .r a.bk-nav svg{display:block!important;width:18px!important;height:18px!important;min-width:18px;flex:0 0 18px}html .pf .foot .bk-foot{align-items:flex-start}html .pf .bk-band a{width:100%;justify-content:center}}
+/* selected work: stacked — title, line and CTA in one row; the live prototype below at 1200px */
+html body .pf #work .case{--cw:min(1200px,calc(100vw - 48px));display:flex!important;flex-direction:column!important;gap:clamp(28px,3vw,40px)!important;width:var(--cw);max-width:none;margin-left:calc((100% - var(--cw))/2)!important;margin-right:0!important;background:none!important;box-shadow:none!important}
+html body .pf #work .case>.c-txt{order:0!important;display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) auto;align-items:end;gap:16px clamp(24px,4vw,64px);padding:0!important;min-height:0!important}
+html body .pf #work .case>.c-txt::before,html body .pf #work .case .c-txt h3::before{content:none!important;display:none!important}
+html body .pf #work .case .c-txt h3{grid-column:1;margin:0!important}
+html body .pf #work .case .c-p{grid-column:2;margin:0!important;max-width:34em!important}
+html body .pf #work .case .pill{grid-column:3;margin:0!important;align-self:end;white-space:nowrap}
+html body .pf #work .case .c-sub,html body .pf #work .case .c-meta,html body .pf #work .case .c-foot,html body .pf #work .case .c-tags{display:none!important}
+html body .pf #work .case>.c-img{order:1!important;width:100%!important;max-width:none!important;max-height:none!important;height:auto!important}
+html body .pf #work .case .pw{min-height:560px}
+html body .pf #work .case .proto.m{min-height:640px}
+@media (max-width:1023px){
+ html body .pf #work .case>.c-txt{grid-template-columns:1fr;align-items:start}
+ html body .pf #work .case .c-txt h3,html body .pf #work .case .c-p,html body .pf #work .case .pill{grid-column:1}
+ html body .pf #work .case .pw{min-height:360px}
+ html body .pf #work .case .proto.m{min-height:0}
+}
+@media (max-width:640px){
+ html body .pf #work .case{--cw:calc(100vw - 32px)}
+ html body .pf #work .case .pw{min-height:260px}
+ html body .pf #work .case .pill{width:100%;justify-content:center}
+}
+@media (min-width:1024px){html body .pf #work .case .cp3{min-height:760px!important}}
+/* v2: title + line stacked, CTA right; animation fills the card */
+html body .pf #work .case>.c-txt{grid-template-columns:minmax(0,1fr) auto!important;grid-template-rows:auto auto;column-gap:32px;row-gap:14px}
+html body .pf #work .case .c-txt h3{grid-column:1!important;grid-row:1}
+html body .pf #work .case .c-p{grid-column:1!important;grid-row:2;max-width:46em!important}
+html body .pf #work .case .pill{grid-column:2!important;grid-row:1/3;align-self:end}
+html body .pf #work .case>.c-img{container-type:inline-size}
+html body .pf #work .case .pw{min-height:0!important;aspect-ratio:960/640}
+html body .pf #work .case .cp3-win{left:0!important;right:0!important;width:100%!important;max-width:100%!important;height:auto!important;transform:none!important}
+html body .pf #work .case .cp3{min-height:calc(100cqw*922/1440 + 176px)!important}
+html body .pf #work #case-4 .cp3{min-height:calc(100cqw*828/1440 + 176px)!important}
+@media (max-width:1023px){
+ html body .pf #work .case>.c-txt{grid-template-columns:1fr!important}
+ html body .pf #work .case .pill{grid-column:1!important;grid-row:3;align-self:start}
+}
 </style>
 </x-dc>
 <script id="bk-js">
@@ -2978,4 +2998,38 @@ function pfBento(root){
   if(document.readyState!=='complete') addEventListener('load',scan);
 })();
 </script>
-</body></html>
+<script>(function(){
+var EIO='cubic-bezier(.65,0,.35,1)',EO='cubic-bezier(.16,1,.3,1)',STEP=4600,MOVE=1500;
+/* slots: 0 = front, 1..3 = the stack receding up-right, 4 = hidden far back, 5 = just left (exits forward-left) */
+var SLOT=[
+ {t:'translate3d(0,0,0) rotateX(9deg) rotateY(-14deg) rotateZ(-1deg)',o:1},
+ {t:'translate3d(17%,-9%,-260px) rotateX(11deg) rotateY(-20deg) rotateZ(-1deg)',o:.92},
+ {t:'translate3d(31%,-17%,-520px) rotateX(13deg) rotateY(-24deg) rotateZ(-1deg)',o:.6},
+ {t:'translate3d(43%,-24%,-780px) rotateX(15deg) rotateY(-28deg) rotateZ(-1deg)',o:.28},
+ {t:'translate3d(52%,-30%,-1040px) rotateX(16deg) rotateY(-30deg) rotateZ(-1deg)',o:0},
+ {t:'translate3d(-34%,10%,260px) rotateX(4deg) rotateY(-6deg) rotateZ(-1deg)',o:0}];
+document.querySelectorAll('[data-glm]').forEach(function(g){
+ var D=[].slice.call(g.querySelectorAll('.gd')),C=[].slice.call(g.querySelectorAll('.glm-cap')),B=[].slice.call(g.querySelectorAll('.glm-bars b')),N=D.length,
+ RM=matchMedia('(prefers-reduced-motion: reduce)').matches,run=false,gen=0,cur=0;
+ function A(el,k,o){return el.animate(k,Object.assign({fill:'forwards'},o))}
+ function wait(ms,my){return new Promise(function(r,j){setTimeout(function(){my===gen?r():j()},ms)})}
+ function slotOf(i,a){return (i-a+N)%N}
+ function z(i,a){var d=slotOf(i,a);return d===5?1:(10-d)}
+ function cap(k){C.forEach(function(c){var on=c.dataset.i===String(k);if(on)A(c,[{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:700,delay:300,easing:EO});else if(+getComputedStyle(c).opacity>0)A(c,[{opacity:getComputedStyle(c).opacity},{opacity:0}],{duration:300})})}
+ function bars(i){B.forEach(function(b,k){b.getAnimations().forEach(function(x){x.cancel()});b.style.transform=k<i?'scaleX(1)':'scaleX(0)';if(k===i)A(b,[{transform:'scaleX(0)'},{transform:'scaleX(1)'}],{duration:STEP,easing:'linear'})})}
+ function drift(a){var im=D[a].querySelector('img');im.getAnimations().forEach(function(x){x.cancel()});A(im,[{transform:'scale(1) translate3d(0,0,0)'},{transform:'scale(1.045) translate3d(-1.2%,-.8%,0)'}],{duration:STEP+MOVE,easing:'cubic-bezier(.37,0,.63,1)'})}
+ function relax(i){var im=D[i].querySelector('img');var cs=getComputedStyle(im).transform;im.getAnimations().forEach(function(x){x.cancel()});A(im,[{transform:cs==='none'?'none':cs},{transform:'none'}],{duration:MOVE,easing:EIO})}
+ function go(a,first){
+  D.forEach(function(el,i){var d=slotOf(i,a),s=SLOT[d];el.style.zIndex=z(i,a);
+   if(first){A(el,[{opacity:0,transform:'translate3d(0,150px,-300px) rotateX(32deg) rotateY(-14deg) rotateZ(-5deg)'},{opacity:s.o,transform:s.t}],{duration:1600,delay:(d===5?0:d)*130,easing:EO});return}
+   var from=getComputedStyle(el),ft=from.transform,fo=from.opacity;el.getAnimations().forEach(function(x){x.cancel()});
+   if(d===4&&slotOf(i,a-1+N)===5){/* wrapped from the left to the back: jump silently */A(el,[{opacity:0,transform:s.t},{opacity:0,transform:s.t}],{duration:1})}
+   else A(el,[{opacity:fo,transform:ft},{opacity:s.o,transform:s.t}],{duration:MOVE,easing:EIO});
+  });
+  if(!first)relax((a-1+N)%N);drift(a);cap(a);bars(a);
+ }
+ async function loop(my){try{cur=0;go(0,true);await wait(STEP,my);for(;;){cur=(cur+1)%N;go(cur,false);await wait(STEP,my)}}catch(e){}}
+ function reset(){gen++;g.querySelectorAll('*').forEach(function(e){e.getAnimations&&e.getAnimations().forEach(function(x){x.cancel()})});D.forEach(function(el){el.style.opacity=''})}
+ if(RM){D.forEach(function(el,i){el.style.opacity=i?0:1;el.style.transform=SLOT[0].t});C[0].style.opacity=1;return}
+ new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!run){run=true;reset();loop(gen)}else if(!e.isIntersecting&&run){run=false;reset()}})},{threshold:.25}).observe(g);
+});})();</script></body></html>
