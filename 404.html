@@ -38,5 +38,14 @@ a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 <div class="row"><a class="pri" href="/">Go to home</a><a class="sec" href="/#work">See selected work</a><a class="sec" href="/interactions">Interactions</a></div>
 </main>
 <script>(function(){var H=document.documentElement;try{localStorage.removeItem('pf-theme')}catch(e){}function sys(){try{return matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}catch(e){return 'dark'}}function set(){var s=sys(),t=s,v=null;try{v=sessionStorage.getItem('pf-theme')}catch(e){}if(v){v=String(v).split('|');if(v[1]===s&&(v[0]==='dark'||v[0]==='light'))t=v[0];else try{sessionStorage.removeItem('pf-theme')}catch(e){}}H.setAttribute('data-theme',t)}set();try{var m=matchMedia('(prefers-color-scheme: dark)');m.addEventListener?m.addEventListener('change',set):m.addListener(set)}catch(e){}document.addEventListener('visibilitychange',set);addEventListener('pageshow',set)})();</script>
-</body>
+<style>/*dkfix*/
+html .pf.dark .sv-page .sv-ap{background:#08090B;box-shadow:inset 0 1px 0 rgba(255,255,255,.08),inset 0 -1px 0 rgba(255,255,255,.08)}
+html .pf.dark .bf-s,html .pf.dark .hb-clk,html .pf.dark .sy-so .sy-stage{box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+html .pf.dark .hb-me{box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+html .pf.dark .sv-btn,html .pf.dark .hb-cta .hb-b1{color:#0F0D0D!important}
+html .pf.dark .hb-cta .hb-b1{background:#FFD105}
+html .pf.dark .sy-st>i b{background:#FFD105}
+html .pf.dark .ap li:hover .ap-n{color:#FFD105}
+html .pf.dark .hb-me figcaption b{color:#0F0D0D!important}html .pf.dark .hb-me figcaption span{color:#5c5c5c!important}
+</style></body>
 </html>
