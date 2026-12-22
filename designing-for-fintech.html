@@ -408,7 +408,7 @@ html .pf.dark .ixb .ixt[data-dk-keep],html .pf.dark .ixr-row .ixt[data-dk-keep]{
 .pf .ixh-b{position:relative;width:250px;height:56px;border-radius:999px;background:var(--ix-glass)!important;-webkit-backdrop-filter:var(--ix-bf);backdrop-filter:var(--ix-bf);box-shadow:var(--ix-gs);overflow:hidden;touch-action:none;transition:transform .4s var(--ix-e)}
 .pf .ixh-f{position:absolute;inset:0;background:var(--ix-fill);transform-origin:0 50%;transform:scaleX(0)}
 .pf .ixh-t{position:absolute;inset:0;display:grid;place-items:center;color:var(--ix-ink);font-size:15px;font-weight:500}
-.pf .ixh-t.xw{color:var(--ix-inv);clip-path:inset(0 calc(100% - var(--p,0) * 100%) 0 0)}
+.pf .ixh-t.xw{color:var(--ix-inv);-webkit-clip-path:inset(0 calc((1 - var(--hp,0)) * 100%) 0 0);clip-path:inset(0 calc((1 - var(--hp,0)) * 100%) 0 0)}
 .pf .ixh-t em{grid-area:1/1;font-style:normal;display:inline-flex;align-items:center;gap:8px;transition:opacity .35s,transform .5s var(--ix-e)}
 .pf .ixh-t .xe1{opacity:0;transform:translateY(14px)}
 .pf .ixh.hd .ixh-b{transform:scale(.985)}
@@ -1657,7 +1657,25 @@ html{scroll-behavior:smooth}
 .pf .cp3.t4{--g:#2F7A27;--gd:#16300F;--glow:#DDF5D6;--rp:rgba(47,122,39,.35);--tk:#97E689;--avb:#E4F8E0;--ar:1440/828;--pa:390/845;--phb:#fff}
 .pf .cp3.t5{--g:#2B5CB0;--gd:#0B1730;--glow:#FFE2CA;--rp:rgba(43,92,176,.35);--tk:#FFC79A;--avb:#E7EEFA}
 
-</style><style id="ap-nav">html .pf .nav li a{white-space:nowrap}@media (max-width:1240px) and (min-width:821px){html .pf .nav ul{gap:20px}}@media (max-width:1100px) and (min-width:821px){html .pf .nav ul{gap:14px}html .pf .nav .r{gap:8px!important}html .pf .nav .pill:not(.bk-nav){font-size:0!important;gap:0!important;padding:0 12px!important}}@media (max-width:960px) and (min-width:821px){html .pf .nav .bk-nav span{display:none}html .pf .nav .bk-nav{padding:0 12px!important;gap:0!important}}@media (max-width:880px) and (min-width:821px){html .pf .nav ul{gap:12px!important}html .pf .nav li a{font-size:13px}}</style></head><body>
+</style><style id="ap-nav">html .pf .nav li a{white-space:nowrap}@media (max-width:1240px) and (min-width:821px){html .pf .nav ul{gap:20px}}@media (max-width:1100px) and (min-width:821px){html .pf .nav ul{gap:14px}html .pf .nav .r{gap:8px!important}html .pf .nav .pill:not(.bk-nav){font-size:0!important;gap:0!important;padding:0 12px!important}}@media (max-width:960px) and (min-width:821px){html .pf .nav .bk-nav span{display:none}html .pf .nav .bk-nav{padding:0 12px!important;gap:0!important}}@media (max-width:880px) and (min-width:821px){html .pf .nav ul{gap:12px!important}html .pf .nav li a{font-size:13px}}</style><style id="ui-std">
+html .pf img[data-ui="m"]{border-radius:12px!important;border:0!important}
+html .pf img[data-ui="w"]{border-radius:10px!important}
+html .pf img[data-ui="w"].uib{box-sizing:border-box!important;object-fit:cover;object-position:50% 0;padding-top:var(--ub,22px)!important;
+ background:#ECEEF2 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='8'%3E%3Ccircle cx='4' cy='4' r='3.5' fill='%23FF5F57'/%3E%3Ccircle cx='19' cy='4' r='3.5' fill='%23FEBC2E'/%3E%3Ccircle cx='34' cy='4' r='3.5' fill='%2328C840'/%3E%3C/svg%3E") no-repeat;
+ background-size:calc(var(--ub,22px) * 1.6) auto;background-position:calc(var(--ub,22px) * .5) 50%;background-position-y:calc(var(--ub,22px) * .5 - var(--ub,22px) * .18)}
+html .pf.dark img[data-ui="w"].uib{background-color:#26272B}
+/* phones: no device frames */
+html .pf .sx-pf{box-shadow:0 30px 60px -24px rgba(0,0,0,.55)!important;border-radius:12px!important;background:transparent!important}
+html body .pf .cg-ph,html .pf .cs-sh-m{padding:0!important;background:transparent!important;border-radius:12px!important}
+html body .pf .cg-ps,html .pf .cs-sh-m img{border-radius:12px!important}
+html .pf .sy-dev .m{border:0!important;border-radius:12px!important}
+/* Me@Titan composite, coded so the screens follow the same rules */
+html body .pf .ttc{position:relative;display:block;width:100%;aspect-ratio:1600/867;height:auto!important;max-width:none}
+html body .pf .ttc img{position:absolute!important;display:block;height:auto!important;max-width:none!important;object-fit:cover;transform:none;box-shadow:0 1px 2px rgba(0,0,0,.08),0 22px 44px -18px rgba(0,0,0,.35)}
+html body .pf .ttc .t1{left:2%;top:6%;width:58%!important;z-index:1}
+html body .pf .ttc .t2{right:2%;top:27%;width:58%!important;z-index:2}
+html body .pf .ttc .t3{left:39%;top:16%;width:17%!important;z-index:3}
+</style></head><body>
 
 <div class="pf">
 <div class="ld" aria-hidden="true"><b><span>Designing for fintech</span></b><i>00</i><span class="bar"></span></div>
@@ -1719,7 +1737,7 @@ html{scroll-behavior:smooth}
 <div class="links">
 <div class="bk-foot"><span>Have an idea?</span><a class="bk-fbtn" href="https://cal.com/sathish-uiux-bookyourslot" target="_blank" rel="noopener noreferrer" data-cta="footer" aria-label="Book a slot (opens in a new tab)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg><span>Book a slot</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
 <a href="mailto:sathishuiux@gmail.com">sathishuiux@gmail.com <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
-<div class="row"><a href="https://drive.google.com/file/d/18N-jOWBr2M2H_kFbqBQ42AX34xGxbZg1/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">Resume <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a href="https://linkedin.com/in/sathishkumaruiux" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
+<div class="row"><a href="https://drive.google.com/file/d/18N-jOWBr2M2H_kFbqBQ42AX34xGxbZg1/view?usp=sharing" target="_blank" rel="noopener noreferrer" aria-label="Resume (opens in a new tab)">Resume <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a href="https://linkedin.com/in/sathishkumaruiux" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a><a href="https://www.instagram.com/skv_design_studio/" target="_blank" rel="noopener noreferrer" aria-label="Instagram, @skv_design_studio (opens in a new tab)">Instagram <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a></div>
 </div>
 <div class="base"><span>© 2026 Sathishkumar V</span></div>
 </div></footer>
@@ -1872,15 +1890,15 @@ function pfIx(r){
   IX.hold=function(S){ var g=G();
     S.insertAdjacentHTML('afterbegin','<div class="ixh"><button type="button" class="ixh-b" aria-label="Hold to submit file"><span class="ixh-f"></span><span class="ixh-t"><em class="xe0">Hold to submit file</em><em class="xe1">'+SV.ok+'Sent to underwriting</em></span><span class="ixh-t xw" aria-hidden="true"><em class="xe0">Hold to submit file</em><em class="xe1">'+SV.ok+'Sent to underwriting</em></span></button><span class="ixh-n">Press and hold</span></div>');
     var R=q(S,'.ixh'), b=q(S,'.ixh-b'), f=q(S,'.ixh-f'), n=q(S,'.ixh-n'), p=0, hold=false, raf=0, last=0, done=false;
-    function tick(t){ var dt=last?t-last:16; last=t; p+= hold? dt/1150 : -dt/380; p=Math.max(0,Math.min(1,p)); f.style.transform='scaleX('+p+')'; b.style.setProperty('--p',p);
+    function tick(t){ var dt=last?t-last:16; last=t; p+= hold? dt/1150 : -dt/380; p=Math.max(0,Math.min(1,p)); f.style.transform='scaleX('+p+')'; b.style.setProperty('--hp',p);
       R.classList.toggle('hd',hold&&p<1); n.textContent= hold? (p<.5?'Keep holding':'Almost there') : 'Press and hold';
       if(p>=1){ finish(); return; } if(!hold&&p<=0){ raf=0; last=0; return; } raf=requestAnimationFrame(tick); }
     function down(){ if(done){ reset(); return; } hold=true; if(!raf){ last=0; raf=requestAnimationFrame(tick); } }
     function up(){ hold=false; }
-    function finish(){ cancelAnimationFrame(raf); raf=0; hold=false; done=true; p=1; f.style.transform='scaleX(1)'; b.style.setProperty('--p',1); R.classList.remove('hd'); R.classList.add('xok'); n.textContent='Filed at 9:41 AM · tap to reset'; burst(S,b,12); }
+    function finish(){ cancelAnimationFrame(raf); raf=0; hold=false; done=true; p=1; f.style.transform='scaleX(1)'; b.style.setProperty('--hp',1); R.classList.remove('hd'); R.classList.add('xok'); n.textContent='Filed at 9:41 AM · tap to reset'; burst(S,b,12); }
     b.addEventListener('pointerdown',function(e){ e.preventDefault(); down(); }); ['pointerup','pointerleave','pointercancel'].forEach(function(ev){ b.addEventListener(ev,up); });
     b.addEventListener('keydown',function(e){ if((e.key===' '||e.key==='Enter')&&!e.repeat){ e.preventDefault(); down(); } }); b.addEventListener('keyup',up);
-    function reset(){ g.bump(); cancelAnimationFrame(raf); raf=0; last=0; p=0; hold=false; done=false; f.style.transform='scaleX(0)'; b.style.setProperty('--p',0); R.className='ixh'; n.textContent='Press and hold'; }
+    function reset(){ g.bump(); cancelAnimationFrame(raf); raf=0; last=0; p=0; hold=false; done=false; f.style.transform='scaleX(0)'; b.style.setProperty('--hp',0); R.className='ixh'; n.textContent='Press and hold'; }
     return {reset:reset, demo:async function(w,C){ await C.to(b); C.down(); down(); await w(560); C.up(); up(); await w(500); await C.to(b,200); C.down(); down(); await w(1250); C.up(); up(); await w(1700); }};
   };
 
@@ -2542,4 +2560,40 @@ html .pf.dark .hb-cta .hb-b1{background:#FFD105}
 html .pf.dark .sy-st>i b{background:#FFD105}
 html .pf.dark .ap li:hover .ap-n{color:#FFD105}
 html .pf.dark .hb-me figcaption b{color:#0F0D0D!important}html .pf.dark .hb-me figcaption span{color:#5c5c5c!important}
-</style></body></html>
+</style><script id="ui-std-js">
+(function(){
+  if(window.__uiStd) return; window.__uiStd=1;
+  var CHROME='.sx-win,.cp3-win,.cg-win,.uib-skip';
+  function bars(){
+    document.querySelectorAll('img:not([data-ui])').forEach(function(i){ var p=i.parentElement; var sb=p&&p.querySelector('img[data-ui]'); if(sb) i.setAttribute('data-ui',sb.getAttribute('data-ui')); });
+    document.querySelectorAll('img[data-ui="w"]').forEach(function(i){
+      if(i.closest(CHROME)) return;
+      var w=i.getBoundingClientRect().width; if(!w) return;
+      if(w<150){ i.classList.remove('uib'); return; }
+      var b=Math.round(Math.max(12,Math.min(26,w*0.032)));
+      i.style.setProperty('--ub',b+'px'); i.classList.add('uib');
+    });
+  }
+  function cards(){
+    var all=document.querySelectorAll('.pf *');
+    for(var k=0;k<all.length;k++){
+      var e=all[k], t=e.tagName;
+      if(t==='IMG'||t==='svg'||t==='BUTTON'||t==='INPUT'||t==='TEXTAREA'||t==='SELECT'||e.closest('svg')) continue;
+      if(e._uiR) continue;
+      var c=getComputedStyle(e), r=parseFloat(c.borderTopLeftRadius)||0, r2=parseFloat(c.borderBottomRightRadius)||0, rm=Math.max(r,r2,parseFloat(c.borderTopRightRadius)||0,parseFloat(c.borderBottomLeftRadius)||0);
+      if(rm<=12||rm>=60) continue;
+      var bx=e.getBoundingClientRect(); if(!bx.width||!bx.height) continue;
+      if(rm>=Math.min(bx.width,bx.height)/2-2) continue;            /* pills and circles */
+      if(c.cursor==='pointer'&&bx.height<64&&e.matches('a,[role=button],.pill,[class*=btn]')) continue; /* buttons */
+      if(e.classList.contains('sx-pf')) continue;
+      function s(v){ v=parseFloat(v)||0; return v>12?'12px':(v+'px'); }
+      e.style.setProperty('border-radius',[s(c.borderTopLeftRadius),s(c.borderTopRightRadius),s(c.borderBottomRightRadius),s(c.borderBottomLeftRadius)].join(' '),'important');
+      e._uiR=1;
+    }
+  }
+  function run(){ bars(); cards(); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',run); else run();
+  addEventListener('load',function(){ run(); setTimeout(run,1200); });
+  var rt; addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(bars,200); });
+})();
+</script></body></html>
